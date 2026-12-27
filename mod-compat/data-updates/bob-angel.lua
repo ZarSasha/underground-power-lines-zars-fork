@@ -61,7 +61,6 @@ FPD.ChangeLocalisedName("technology", ID.tech.insulated_cable, {
 
 -- Reorders items and recipes, replaces ingredients with their equivalents.
 
-
 do  -- Items:
     local elastomer = data.raw.item[ID.item.wood_elastomer]
     if elastomer ~= nil then

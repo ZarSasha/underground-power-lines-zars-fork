@@ -14,6 +14,9 @@ local mod = {
     prefix = "uplz-",
 
     -- Checks for presence of other mods:
+
+    -- Basic Chemistry:
+    basic_chemistry   = mods["basic-chemistry"    ] and true or false,
     -- Bob's mod suite:
     bob_electronics   = mods["bobelectronics"     ] and true or false,
     bob_plates        = mods["bobplates"          ] and true or false,

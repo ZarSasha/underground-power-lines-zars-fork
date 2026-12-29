@@ -41,6 +41,7 @@ local recipe = {
     elastomer_cable  = prefix.."elastomer-insulated-copper-cable",
     rubber_cable     = prefix.."rubber-insulated-copper-cable",
     plastic_cable    = prefix.."plastic-insulated-copper-cable",
+    syn_bar_cable    = prefix.."uplz-bc-synbar-insulated-copper-cable", -- Basic Chemistry
     synthetic_rubber = prefix.."synthetic-rubber",
     wood_elastomer   = item.wood_elastomer,
     resin            = item.resin

@@ -28,7 +28,7 @@ do
         },
         categories = { "crafting" },
         --subgroup = "",
-        order = "a[basic-intermediates]-c[insulated-copper-cable-0-synthetic-bar]",
+        order = "a[basic-intermediates]-c[insulated-copper-cable-4]",
         enabled = false,
         energy_required = 0.5,
         ingredients = {

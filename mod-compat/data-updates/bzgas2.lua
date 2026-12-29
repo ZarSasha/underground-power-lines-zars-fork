@@ -28,7 +28,7 @@ local bakelite_cable = {
     },
     categories = { "crafting" },
     --subgroup = "",
-    order = "a[basic-intermediates]-c[insulated-copper-cable-0-bakelite]",
+    order = "a[basic-intermediates]-c[insulated-copper-cable-4]",
     enabled = false,
     energy_required = 0.5,
     ingredients = {

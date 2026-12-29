@@ -1,4 +1,13 @@
 ---------------------------------------------------------------------------------------------------
+Version: 1.0.5
+Date: 2026-12-29
+  Compatibility:
+    - Basic Chemistry: Created adaptation for this mod. Added a new recipe for the insulated copper
+      cable which makes use of the synthetic bar, an early alternative to plastic. Unlocks with the
+      relevant tech.
+  Info:
+    - Fixed some small typos in the changelog.
+---------------------------------------------------------------------------------------------------
 Version: 1.0.4
 Date: 2026-11-16
   Compatibility:
@@ -25,7 +34,7 @@ Date: 2026-11-13
 Version: 1.0.1
 Date: 2026-11-12
   Compatibility:
-    - Bob´s & Angel's: Generally refined the adaptations to provide multi-stage compatiblity. When
+    - Bob's & Angel's: Generally refined the adaptations to provide multi-stage compatiblity. When
       Bob's Electronics is present without Angels' Petrochemical Processing, wood elastomer will be
       hidden, because rubber is way easier to produce. When the latter is present, but not Angel's
       Bio Processing, elastomer production will be adapted to fit in with the existing resin
@@ -83,7 +92,7 @@ Date: 2026-11-11
   Info:
     - Overhauled names and descriptions, reordered items and recipes.
   Compatibility:
-    - Bob´s & Angel's: Makes use of the resin and rubber from these mods. Compatiblity is not
+    - Bob's & Angel's: Makes use of the resin and rubber from these mods. Compatiblity is not
       complete and assumes the presence of "Bob's Electronics", "Bob's Metals, Chemicals and
       Intermediates", "Angel's Petrochemical Processing" and optionally "Angel's Bio Processing".
     - Krastorio 2: Adapts recipes to match changes made, and even provides an underground variant

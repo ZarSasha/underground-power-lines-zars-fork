@@ -104,7 +104,7 @@ table.insert(prototypes, {
           icon_size = 64, scale = 0.250, shift = {-8,-8} }
     },
     categories = { "crafting" },
-    order = "a[basic-intermediates]-c[insulated-copper-cable-1]",
+    order = "a[basic-intermediates]-c[insulated-copper-cable]-a[elastomer]",
     enabled = false,
     energy_required = 0.5,
     ingredients = {
@@ -135,7 +135,7 @@ table.insert(prototypes, {
     },
     categories = { "crafting" },
     --subgroup = "",
-    order = "a[basic-intermediates]-c[insulated-copper-cable-2]",
+    order = "a[basic-intermediates]-c[insulated-copper-cable]-b[rubber]",
     enabled = false,
     energy_required = 0.5,
     ingredients = {
@@ -164,7 +164,7 @@ table.insert(prototypes, {
           icon_size = 64, scale = 0.250, shift = {-8,-8} }
     },
     categories = { "crafting" },
-    order = "a[basic-intermediates]-c[insulated-copper-cable-3]",
+    order = "a[basic-intermediates]-c[insulated-copper-cable]-c[plastic]",
     enabled = false,
     energy_required = 0.5,
     ingredients = {

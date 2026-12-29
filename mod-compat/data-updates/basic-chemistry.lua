@@ -10,8 +10,8 @@ local FPD  = require "functions.prototypes-database"
 ---------------------------------------------------------------------------------------------------
 -- BASIC CHEMISTRY
 ---------------------------------------------------------------------------------------------------
--- Basic Chemistry adds provides crude plastic early on. This adaptation creates a new recipe for
--- insulated copper cable that takes advantage of it. Unlocks with the relevant tech.
+-- Basic Chemistry provides crude plastic early on. This adaptation creates a new recipe for the
+-- insulated copper cable which takes advantage of it. Unlocks with the relevant tech.
 
 --- RECIPE ---
 
@@ -28,7 +28,7 @@ do
         },
         categories = { "crafting" },
         --subgroup = "",
-        order = "a[basic-intermediates]-c[insulated-copper-cable-4]",
+        order = "a[basic-intermediates]-c[insulated-copper-cable]-a[synthetic-bar]",
         enabled = false,
         energy_required = 0.5,
         ingredients = {
@@ -47,6 +47,11 @@ end
 --- TECH ---
 
 FPD.AddRecipeUnlock("bc-basic-chemistry", ID.recipe.syn_bar_cable)
+
+--[[ should not be needed!
+if MOD.SPACE_AGE and settings.startup["bc-simple-mode"].value == true then
+    FPD.AddRecipeUnlock("biochamber", ID.recipe.plastic_cable)
+end]]
 
 ---------------------------------------------------------------------------------------------------
 -- END NOTES

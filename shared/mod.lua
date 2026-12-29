@@ -15,6 +15,9 @@ local mod = {
 
     -- Checks for presence of other mods:
 
+    -- Space Age DLC
+    SPACE_AGE         = mods["space-age"          ] and true or false,
+
     -- Basic Chemistry:
     basic_chemistry   = mods["basic-chemistry"    ] and true or false,
     -- Bob's mod suite:

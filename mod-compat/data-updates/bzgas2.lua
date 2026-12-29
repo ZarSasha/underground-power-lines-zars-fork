@@ -4,7 +4,7 @@
 --  ┗┛┗┛┛ ┗┣┛┛┗ ┻ ┻┻┛┻┗┛┻ ┻ ┗┛
 ---------------------------------------------------------------------------------------------------
 local MOD  = require "shared.mod"
-if not MOD.bz_natural_gas_2 then return end
+if MOD.SPACE_AGE or not MOD.bz_natural_gas_2 then return end
 local ID   = require "shared.names"
 local FPD  = require "functions.prototypes-database"
 ---------------------------------------------------------------------------------------------------
@@ -22,9 +22,9 @@ local bakelite_cable = {
     name = ID.recipe.bakelite_cable,
     icons = {
         { icon = "__"..MOD.name.."__/graphics/icons/insulated-cable.png",
-            icon_size = 64, scale = 0.500, shift = { 0, 0} },
+            icon_size =  64, scale = 0.500, shift = { 0, 0} },
         { icon = "__bzgas2__/graphics/icons/bakelite.png",
-            icon_size = 64, scale = 0.250, shift = {-8,-8} }
+            icon_size = 128, scale = 0.250, shift = {-8,-8} }
     },
     categories = { "crafting" },
     --subgroup = "",

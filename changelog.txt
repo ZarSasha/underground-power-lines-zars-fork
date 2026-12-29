@@ -1,10 +1,11 @@
 ---------------------------------------------------------------------------------------------------
-Version: 1.1.0
-Date: 2026-12-27
-  Major Features:
-    -
+Version: 1.0.5
+Date: 2026-12-29
+  Compatibility:
+    - Basic Chemistry: Created adaptation for this mod. Added a new recipe for the insulated copper
+      cable which makes use of the crude plastic. Unlocks with the relevant tech.
   Info:
-    - Fixed a small typo in changelog entry for v1.0.1.
+    - Fixed some small typos in the changelog.
 ---------------------------------------------------------------------------------------------------
 Version: 1.0.4
 Date: 2026-11-16
@@ -90,7 +91,7 @@ Date: 2026-11-11
   Info:
     - Overhauled names and descriptions, reordered items and recipes.
   Compatibility:
-    - Bob´s & Angel's: Makes use of the resin and rubber from these mods. Compatiblity is not
+    - Bob's & Angel's: Makes use of the resin and rubber from these mods. Compatiblity is not
       complete and assumes the presence of "Bob's Electronics", "Bob's Metals, Chemicals and
       Intermediates", "Angel's Petrochemical Processing" and optionally "Angel's Bio Processing".
     - Krastorio 2: Adapts recipes to match changes made, and even provides an underground variant

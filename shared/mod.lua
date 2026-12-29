@@ -20,6 +20,8 @@ local mod = {
     -- Bob's mod suite:
     bob_electronics   = mods["bobelectronics"     ] and true or false,
     bob_plates        = mods["bobplates"          ] and true or false,
+    -- Natural Gas (by Morganni):
+    bz_natural_gas_2  = mods["bzgas2"             ] and true or false,
     -- Angel's mod suite:
     angels_bioproc    = mods["angelsbioprocessing"] and true or false,
     angels_smelting   = mods["angelssmelting"     ] and true or false,

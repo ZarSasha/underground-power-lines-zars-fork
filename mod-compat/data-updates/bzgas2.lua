@@ -24,7 +24,7 @@ local bakelite_cable = {
         { icon = "__"..MOD.name.."__/graphics/icons/insulated-cable.png",
             icon_size =  64, scale = 0.500, shift = { 0, 0} },
         { icon = "__bzgas2__/graphics/icons/bakelite.png",
-            icon_size = 128, scale = 0.125, shift = {-8,-8} }
+            icon_size = 128, scale = 0.100, shift = {-8,-8} }
     },
     categories = { "crafting" },
     --subgroup = "",

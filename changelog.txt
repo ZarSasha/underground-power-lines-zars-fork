@@ -2,10 +2,11 @@
 Version: 1.0.6
 Date: 2026-12-31
   Compatibility:
-    - Scrappy Industry: Created adaptation for this mod. All electric outlets now produce a bit of
-      copper scrap just like their vanilla counterparts. On the other hand, the insulated copper
-      cable has been prevented from doing the same, because the material used for insulation can be
-      many things, and I don't think that cables should ever lose any copper from being wrapped.
+    - Scrappy Industry: Created adaptation for this mod. All electric outlets now also produce a
+      bit of copper scrap as they should. On the other hand, the insulated copper cable will
+      neither fail nor drop any scrap by default (with "no mercy" enabled, they can fail, but will
+      only produce copper scrap, while the insulating material is always lost). Rubber will never
+      fail or produce scrap, because it is a chemical product.
 ---------------------------------------------------------------------------------------------------
 Version: 1.0.5
 Date: 2026-12-29

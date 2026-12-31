@@ -4,7 +4,7 @@
 --  ┗┛┗┛┛ ┗┣┛┛┗ ┻ ┻┻┛┻┗┛┻ ┻ ┗┛
 ---------------------------------------------------------------------------------------------------
 local MOD  = require "shared.mod"
-if not MOD.scrappy_industry then return end
+if not MOD.scrap_industry then return end
 local ID   = require "shared.names"
 --local FPL  = require "functions.prototypes-local"
 --local FPD  = require "functions.prototypes-database"

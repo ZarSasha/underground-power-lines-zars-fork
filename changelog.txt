@@ -3,9 +3,9 @@ Version: 1.0.6
 Date: 2026-12-31
   Compatibility:
     - Scrappy Industry: Created adaptation for this mod. Recipes for all electric outlets now also
-      produce a bit of copper scrap as they should, and those for insulated cobber cable may do the
-      same, but only if "no mercy" is enabled (the insulating material will always just be lost).
-      The recipe for rubber was also simplified and will never fail or produce scrap.
+      produce a bit of copper scrap as they should, and those for insulated cobber cable may fail
+      and do the same, but only if "no mercy" is enabled (the insulating material will always just
+      be lost). The recipe for rubber was also simplified and will never fail or produce scrap.
 ---------------------------------------------------------------------------------------------------
 Version: 1.0.5
 Date: 2026-12-29

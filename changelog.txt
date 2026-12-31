@@ -1,4 +1,12 @@
 ---------------------------------------------------------------------------------------------------
+Version: 1.0.6
+Date: 2026-12-31
+  Compatibility:
+    - Scrappy Industry: Created adaptation for this mod. All electric outlets now produce a bit of
+      copper scrap just like their vanilla counterparts. On the other hand, the insulated copper
+      cable has been prevented from doing the same, because the material used for insulation can be
+      many things, and I don't think that cables should ever lose any copper from being wrapped.
+---------------------------------------------------------------------------------------------------
 Version: 1.0.5
 Date: 2026-12-29
   Compatibility:

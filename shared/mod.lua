@@ -37,6 +37,8 @@ local mod = {
     -- Pyanodon's mod suite:
     py_coal_proc      = mods["pycoalprocessing"   ] and true or false,
     py_petroleum      = mods["pypetroleumhandling"] and true or false,
+    -- Scrappy Industry:
+    scrap_industry    = mods["scrap-industry"     ] and true or false,
     -- Space Exploration:
     space_exploration = mods["space-exploration"  ] and true or false,
     -- Wooden Industry:

@@ -9,6 +9,7 @@ require "mod-compat.data-updates.bob-angel"         -- (Bob's & Angel's mod suit
 require "mod-compat.data-updates.delta-rubber"      -- Rubber [∆]
 require "mod-compat.data-updates.krastorio2"        -- Krastorio 2
 require "mod-compat.data-updates.pyanodon"          -- (Pyanodon's mod suite)
+require "mod-compat.data-updates.scrap-industry"    -- Scrappy Industry
 require "mod-compat.data-updates.space-exploration" -- Space Exploration
 require "mod-compat.data-updates.wood-industry"     -- Wooden Industry
 

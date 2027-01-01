@@ -30,16 +30,16 @@ ScrapIndustry.items[ID.item.insulated_cable] = {
 ScrapIndustry.recipes[ID.recipe.synthetic_rubber] = { ignore = true }
 
 if mercy_mode then
-    -- Ensures that none of the insulated cable recipes fail or produce any kind of scrap.
-    ScrapIndustry.recipes[ID.recipe.elastomer_cable]  = { ignore = true }
-    ScrapIndustry.recipes[ID.recipe.rubber_cable]     = { ignore = true }
-    ScrapIndustry.recipes[ID.recipe.plastic_cable]    = { ignore = true }
+    -- Mercy: Ensures that none of the insulated cable recipes fail or produce any kind of scrap.
+    ScrapIndustry.recipes[ID.recipe.elastomer_cable] = { ignore = true }
+    ScrapIndustry.recipes[ID.recipe.rubber_cable]    = { ignore = true }
+    ScrapIndustry.recipes[ID.recipe.plastic_cable]   = { ignore = true }
     if MOD.basic_chemistry then
         ScrapIndustry.recipes[ID.recipe.syn_bar_cable] = { ignore = true }
     end
 else
-    -- Allows copper scrap from the recipe for insulated cable, but removes plastic bits from the
-    -- plastic variant, for the sake of consistency with the rest of the recipes.
+    -- No mercy: Allows copper scrap from the recipe for insulated cable, but still removes plastic
+    -- bits from the plastic variant, for the sake of consistency with the rest of the recipes.
     ScrapIndustry.recipes[ID.recipe.plastic_cable] = {
         fake_ingredients = {{ type = "item", name = "copper-cable", amount = 2 }}
     }

@@ -2,7 +2,7 @@
 ATTRIBUTION
 -------------------------------------------------------------------------------
 
-The images for resin within th graphics folder were borrowed from the mod
+The images for resin within the graphics folder were borrowed from the mod
 "Rubber [Δ]" by AzzyBunn/AzraelBunn, which has been released under the GNU
 LESSER GENERAL PUBLIC LICENSE V3.
 

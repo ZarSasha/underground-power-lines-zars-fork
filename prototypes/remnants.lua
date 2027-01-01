@@ -25,7 +25,6 @@ local function createUndergroundOutletRemnants(poleName)
         time_before_removed = 60 * 60 * 15,
         final_render_layer = "remnants",
         animation_overlay_final_render_layer = "object",
-        --remove_on_tile_placement = false
     }
     if remnants.selection_box[2][1] <= 0.5 then
         remnants.animation = { layers = {{

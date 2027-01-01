@@ -64,7 +64,7 @@ table.insert(prototypes, {
     icon = "__"..MOD.name.."__/graphics/technology/synthetic-rubber.png",
     icon_size = 128,
     prerequisites = {
-        "oil-processing" --, "sulfur-processing"
+        "oil-processing"
     },
     effects = {
         { type = "unlock-recipe", recipe = ID.recipe.rubber_cable     },
